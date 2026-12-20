@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Part7EastmanCayden.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout x:Name="WeatherStackLayout">
+            <Label Text="Welcome to Cayden's Weather App"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center"
+                   FontSize="Title"
+                   VerticalOptions="Center" />
+                  
+            
+            <Entry x:Name="EntryZipCode"
+                   Placeholder="Enter zip code"
+                   HorizontalTextAlignment="Center"
+                   HorizontalOptions="Center"
+                   FontSize="Medium"
+                   Margin="20"
+                   Keyboard="Numeric" />
+            
+            <Button x:Name="ButtonShowTemperature"
+                    Text="Show Temperature"
+                    VerticalOptions="Center"
+                    Margin="20"
+                    Padding="20"
+                    Clicked="ButtonShowTemperature_Clicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
